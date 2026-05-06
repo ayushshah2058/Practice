@@ -1,0 +1,32 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+<meta charset="UTF-8" /> 
+<meta name="viewport" content="width=device-width, 
+initial-scale=1.0" /> 
+<title>Loader</title> 
+<style>
+    .loader{
+        width: 200px;
+        height: 200px;
+        border: 20px solid rgb(248, 248, 175) ;
+        border-bottom-color: red;
+        border-radius: 50%;
+        animation: rotation 0.5s linear infinite;
+    }
+    @keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+    }
+</style>
+<link rel="stylesheet" href="style.css" /> 
+</head> 
+<body> 
+<h1>Loader</h1> 
+<div class="loader"></div> 
+</body> 
+</html> 
